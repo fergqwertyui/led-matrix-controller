@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.env
+.cache
+weather_cache.json
+server_settings.json
